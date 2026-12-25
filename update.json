@@ -1,13 +1,13 @@
 {
- "ver": "5.5",
- "note": "가상 체험과 코딩 놀이가 새로 생겼어요",
+ "ver": "5.6",
+ "note": "탐구 교실, 꼼꼼히 하기, 보호자 앱 연결이 생겼어요",
  "files": [
   {
-   "file": "main-5.5.dat",
+   "file": "main-5.6.dat",
    "pkg": "kr.family.playground",
-   "code": 10,
-   "size": 24885007,
-   "sha256": "44197035c03c2c578bbba7f4ff73aa6ea6659c8d1390ae0a858c1952960475a1",
+   "code": 11,
+   "size": 24905687,
+   "sha256": "10a4ca5f7d2a8f2cb0cfea8e52114040deea50cf22d2bd1ff7b139e9a6fc618f",
    "enc": 1
   },
   {
@@ -58,6 +58,14 @@
    "code": 8,
    "size": 22171433,
    "sha256": "48b65ea3bcd551c5011e58ef0902b513ad6b850ae862893400cab13b99931e8a",
+   "enc": 1
+  },
+  {
+   "file": "books7-5.6.dat",
+   "pkg": "kr.family.playground.books7",
+   "code": 9,
+   "size": 1418665,
+   "sha256": "9824725e84192a13843f15326f6963900a16fe578a2703da94cad109a28dab0a",
    "enc": 1
   }
  ],
