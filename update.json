@@ -1,13 +1,13 @@
 {
- "ver": "5.3",
- "note": "3D 카트와 파티 게임, 요정 나라",
+ "ver": "5.4",
+ "note": "오디오북 열 편, 새 동화 쉰 권, 파티 미니게임 열 개",
  "files": [
   {
-   "file": "main-5.3.dat",
+   "file": "main-5.4.dat",
    "pkg": "kr.family.playground",
-   "code": 8,
-   "size": 24794618,
-   "sha256": "1eaa4bebb597ee5c93fc20d9fc7f336c3b76e6e78b34cab0a7356eb65b68ea3b",
+   "code": 9,
+   "size": 24885007,
+   "sha256": "ffa60baae8fc2965b33d41120264d60405dc493de0237537d73b483627e44622",
    "enc": 1
   },
   {
@@ -32,6 +32,24 @@
    "code": 6,
    "size": 22802830,
    "sha256": "4492d737553a8a97cce0f0a41b487b5f9c1dd748202d9900eb27e20071c160b0",
+   "enc": 1
+  }
+ ],
+ "packs": [
+  {
+   "file": "books4-5.4.dat",
+   "pkg": "kr.family.playground.books4",
+   "code": 7,
+   "size": 22552983,
+   "sha256": "65c3d19ea3b8e80129df528102b29877b292384718ab084455d7670ebfd80e00",
+   "enc": 1
+  },
+  {
+   "file": "books5-5.4.dat",
+   "pkg": "kr.family.playground.books5",
+   "code": 7,
+   "size": 17987713,
+   "sha256": "db4cabd1caf09cecdd4e0bb16a14136d994af255320ca154c72511cca2bfeba0",
    "enc": 1
   }
  ],
