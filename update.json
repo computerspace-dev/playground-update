@@ -1,0 +1,40 @@
+{
+ "ver": "5.3",
+ "note": "3D 카트와 파티 게임, 요정 나라",
+ "files": [
+  {
+   "file": "main-5.3.dat",
+   "pkg": "kr.family.playground",
+   "code": 8,
+   "size": 24794618,
+   "sha256": "1eaa4bebb597ee5c93fc20d9fc7f336c3b76e6e78b34cab0a7356eb65b68ea3b",
+   "enc": 1
+  },
+  {
+   "file": "books-5.1.dat",
+   "pkg": "kr.family.playground.books",
+   "code": 6,
+   "size": 23846828,
+   "sha256": "c488d76ff041cae4d017ed7e9c3127f4d9459d45bb7eca4ccaac2d99d0b77d7a",
+   "enc": 1
+  },
+  {
+   "file": "books2-5.1.dat",
+   "pkg": "kr.family.playground.books2",
+   "code": 6,
+   "size": 22927960,
+   "sha256": "b5b35a61b21f44fd2410896498d621e155ed23d4895d0a3a2b9a221f928a21e0",
+   "enc": 1
+  },
+  {
+   "file": "books3-5.1.dat",
+   "pkg": "kr.family.playground.books3",
+   "code": 6,
+   "size": 22802830,
+   "sha256": "4492d737553a8a97cce0f0a41b487b5f9c1dd748202d9900eb27e20071c160b0",
+   "enc": 1
+  }
+ ],
+ "allow": {},
+ "block": []
+}
