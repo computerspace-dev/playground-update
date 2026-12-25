@@ -1,13 +1,13 @@
 {
- "ver": "6.1",
- "note": "보호자가 보낸 한마디가 부모 목소리로 들려요",
+ "ver": "6.2",
+ "note": "모아모아 타일",
  "files": [
   {
-   "file": "main-6.1.dat",
+   "file": "main-6.2.dat",
    "pkg": "kr.family.playground",
-   "code": 16,
-   "size": 24926240,
-   "sha256": "7c86e98c923a3776388859c38543a1d6191f4045a29d4c0780c329eb57c22f58",
+   "code": 17,
+   "size": 24934506,
+   "sha256": "f47ee50c2ad2c62207e1fb844da6ca755ce3dbaf5d3dff90c37e942c3c6922a1",
    "enc": 1
   },
   {
@@ -61,11 +61,11 @@
    "enc": 1
   },
   {
-   "file": "books7-6.0.dat",
+   "file": "books7-6.2.dat",
    "pkg": "kr.family.playground.books7",
-   "code": 11,
-   "size": 12452591,
-   "sha256": "2329580ec1ed6d6ebd2ef455a21aa92c7285755cf9bfaddd7f1cc9ce8777e473",
+   "code": 12,
+   "size": 13730877,
+   "sha256": "01fc7a432a56cc9a1c9d85f7aed36b4f21311a131e0050e04ff29563cc2c1b80",
    "enc": 1
   }
  ],
