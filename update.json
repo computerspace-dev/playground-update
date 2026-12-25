@@ -1,13 +1,13 @@
 {
- "ver": "5.7",
- "note": "첫 화면이 다섯 방으로 나뉘고 달력이 생겼어요. 탐구 교실이 40단원으로 늘고 피터팬이 들어왔어요.",
+ "ver": "5.8",
+ "note": "모든 게임이 쉬움으로 시작하고, 가려지거나 잘리던 메뉴를 정리했어요",
  "files": [
   {
-   "file": "main-5.7.dat",
+   "file": "main-5.8.dat",
    "pkg": "kr.family.playground",
-   "code": 12,
+   "code": 13,
    "size": 24909783,
-   "sha256": "6686f71976ebcef74d3d5afacddf566f4989b39ca3d0b3bc07ad927da6a3e305",
+   "sha256": "3d2f35430a289a1c39fe978d5d6963c79d49598f6440760c3d753600b777b281",
    "enc": 1
   },
   {
