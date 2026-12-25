@@ -1,13 +1,13 @@
 {
- "ver": "5.9",
- "note": "밖에서 휴대폰 핫스팟에 연결했을 때 보호자 앱이 태블릿을 더 잘 찾아요",
+ "ver": "6.0",
+ "note": "새 게임 보물섬 탐험대: 섬 다섯 곳에서 보물 15개와 동물 친구 15마리를 찾아요",
  "files": [
   {
-   "file": "main-5.9.dat",
+   "file": "main-6.0.dat",
    "pkg": "kr.family.playground",
-   "code": 14,
-   "size": 24909783,
-   "sha256": "a7478fc169d9c8ac78ae8837585534265fed4150a419e77805fec9bf3e44db57",
+   "code": 15,
+   "size": 24922144,
+   "sha256": "6be94199bdf5c7abcdef1a66167450cf7b47b3ec1983bb21ff5fae644f1034b4",
    "enc": 1
   },
   {
@@ -61,11 +61,11 @@
    "enc": 1
   },
   {
-   "file": "books7-5.7.dat",
+   "file": "books7-6.0.dat",
    "pkg": "kr.family.playground.books7",
-   "code": 10,
-   "size": 9428857,
-   "sha256": "a15d85037705bc6db4847463e4340d85c9dc87759001d36db59c1666f3cf255b",
+   "code": 11,
+   "size": 12452591,
+   "sha256": "2329580ec1ed6d6ebd2ef455a21aa92c7285755cf9bfaddd7f1cc9ce8777e473",
    "enc": 1
   }
  ],
