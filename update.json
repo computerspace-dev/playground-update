@@ -1,13 +1,13 @@
 {
- "ver": "5.6",
- "note": "탐구 교실, 꼼꼼히 하기, 보호자 앱 연결이 생겼어요",
+ "ver": "5.7",
+ "note": "첫 화면이 다섯 방으로 나뉘고 달력이 생겼어요. 탐구 교실이 40단원으로 늘고 피터팬이 들어왔어요.",
  "files": [
   {
-   "file": "main-5.6.dat",
+   "file": "main-5.7.dat",
    "pkg": "kr.family.playground",
-   "code": 11,
-   "size": 24905687,
-   "sha256": "10a4ca5f7d2a8f2cb0cfea8e52114040deea50cf22d2bd1ff7b139e9a6fc618f",
+   "code": 12,
+   "size": 24909783,
+   "sha256": "6686f71976ebcef74d3d5afacddf566f4989b39ca3d0b3bc07ad927da6a3e305",
    "enc": 1
   },
   {
@@ -61,11 +61,11 @@
    "enc": 1
   },
   {
-   "file": "books7-5.6.dat",
+   "file": "books7-5.7.dat",
    "pkg": "kr.family.playground.books7",
-   "code": 9,
-   "size": 1418665,
-   "sha256": "9824725e84192a13843f15326f6963900a16fe578a2703da94cad109a28dab0a",
+   "code": 10,
+   "size": 9428857,
+   "sha256": "a15d85037705bc6db4847463e4340d85c9dc87759001d36db59c1666f3cf255b",
    "enc": 1
   }
  ],
