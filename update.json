@@ -1,13 +1,13 @@
 {
- "ver": "5.4",
- "note": "오디오북 열 편, 새 동화 쉰 권, 파티 미니게임 열 개",
+ "ver": "5.5",
+ "note": "가상 체험과 코딩 놀이가 새로 생겼어요",
  "files": [
   {
-   "file": "main-5.4.dat",
+   "file": "main-5.5.dat",
    "pkg": "kr.family.playground",
-   "code": 9,
+   "code": 10,
    "size": 24885007,
-   "sha256": "ffa60baae8fc2965b33d41120264d60405dc493de0237537d73b483627e44622",
+   "sha256": "44197035c03c2c578bbba7f4ff73aa6ea6659c8d1390ae0a858c1952960475a1",
    "enc": 1
   },
   {
@@ -50,6 +50,14 @@
    "code": 7,
    "size": 17987713,
    "sha256": "db4cabd1caf09cecdd4e0bb16a14136d994af255320ca154c72511cca2bfeba0",
+   "enc": 1
+  },
+  {
+   "file": "books6-5.5.dat",
+   "pkg": "kr.family.playground.books6",
+   "code": 8,
+   "size": 22171433,
+   "sha256": "48b65ea3bcd551c5011e58ef0902b513ad6b850ae862893400cab13b99931e8a",
    "enc": 1
   }
  ],
