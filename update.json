@@ -1,13 +1,13 @@
 {
- "ver": "6.0",
- "note": "새 게임 보물섬 탐험대: 섬 다섯 곳에서 보물 15개와 동물 친구 15마리를 찾아요",
+ "ver": "6.1",
+ "note": "보호자가 보낸 한마디가 부모 목소리로 들려요",
  "files": [
   {
-   "file": "main-6.0.dat",
+   "file": "main-6.1.dat",
    "pkg": "kr.family.playground",
-   "code": 15,
-   "size": 24922144,
-   "sha256": "6be94199bdf5c7abcdef1a66167450cf7b47b3ec1983bb21ff5fae644f1034b4",
+   "code": 16,
+   "size": 24926240,
+   "sha256": "7c86e98c923a3776388859c38543a1d6191f4045a29d4c0780c329eb57c22f58",
    "enc": 1
   },
   {
