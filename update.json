@@ -1,13 +1,13 @@
 {
- "ver": "6.6",
- "note": "영상 보는 중에도 바로 조절, 통화 잡음 줄이기",
+ "ver": "6.7",
+ "note": "공부마다 별 더 주기, 자주 쓰는 말 넣고 지우기",
  "files": [
   {
-   "file": "main-6.6.dat",
+   "file": "main-6.7.dat",
    "pkg": "kr.family.playground",
-   "code": 21,
-   "size": 24946861,
-   "sha256": "2fbf92a6a0ef23dae78673cafcbfef1b82d99f8c931c36cc5778db0164f69d64",
+   "code": 22,
+   "size": 24968038,
+   "sha256": "c96915fd80e860552c6dacf3d6629160e3a39d111922961e818da581c31b72f5",
    "enc": 1
   },
   {
