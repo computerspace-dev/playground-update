@@ -1,8 +1,8 @@
 {
- "ver": "1.9",
- "code": 10,
- "note": "영상 보는 중에도 바로 조절, 통화 잡음 줄이기",
- "file": "parent-1.9.dat",
+ "ver": "2.0",
+ "code": 11,
+ "note": "공부마다 별 더 주기, 자주 쓰는 말 넣고 지우기",
+ "file": "parent-2.0.dat",
  "size": 1336017,
- "sha256": "4d3ead8d7c9265cca22f00c02b6423c2b7950e4198bd7deb89a3842c5a0c4a1a"
+ "sha256": "dffff023dbbe75cfa1db6b970555d80422854f7368ed1d2d67da0bb4860a4c81"
 }
