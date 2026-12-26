@@ -1,8 +1,8 @@
 {
- "ver": "1.4",
- "code": 5,
- "note": "내 목소리로 한마디 보내기: 누르고 말하기, 목소리 등록",
- "file": "parent-1.4.dat",
- "size": 922719,
- "sha256": "9cd95c630661523dd4018b9c96cf54b309e8e1236de2bcc09bc58829f7cac0ef"
+ "ver": "1.5",
+ "code": 6,
+ "note": "태블릿을 원하는 메뉴로 보내기, 정한 시간 동안 머물기",
+ "file": "parent-1.5.dat",
+ "size": 926880,
+ "sha256": "47a52cb404ce46d2bcbe587e03d3b2009a53d7083d1ce147defb9c02fc04ff82"
 }
