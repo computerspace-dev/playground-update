@@ -1,13 +1,13 @@
 {
- "ver": "6.5",
- "note": "내 영상은 놀이 시간을 쓰지 않아요",
+ "ver": "6.6",
+ "note": "영상 보는 중에도 바로 조절, 통화 잡음 줄이기",
  "files": [
   {
-   "file": "main-6.5.dat",
+   "file": "main-6.6.dat",
    "pkg": "kr.family.playground",
-   "code": 20,
-   "size": 24938669,
-   "sha256": "c598e6cf9cd3180124c7a8105060f0c99bb4db7b1bfa3b78830bef12f2b6c31f",
+   "code": 21,
+   "size": 24946861,
+   "sha256": "2fbf92a6a0ef23dae78673cafcbfef1b82d99f8c931c36cc5778db0164f69d64",
    "enc": 1
   },
   {
