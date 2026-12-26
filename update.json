@@ -1,13 +1,13 @@
 {
- "ver": "6.3",
- "note": "보물섬 탐험대 자동 점프, 보호자 앱에서 메뉴로 보내기",
+ "ver": "6.4",
+ "note": "매일 학습지, 초등 4학년 과정까지, 완독 표시",
  "files": [
   {
-   "file": "main-6.3.dat",
+   "file": "main-6.4.dat",
    "pkg": "kr.family.playground",
-   "code": 18,
-   "size": 24934573,
-   "sha256": "59f48530e5051f1ec1db67762ffd6ff7c57555578cc22d9802613cb63cf28a10",
+   "code": 19,
+   "size": 24938669,
+   "sha256": "a0b33af0ace9e418668e9f880790e57e294db3ad22e0376aa985051323f0373b",
    "enc": 1
   },
   {
@@ -61,11 +61,11 @@
    "enc": 1
   },
   {
-   "file": "books7-6.3.dat",
+   "file": "books7-6.4.dat",
    "pkg": "kr.family.playground.books7",
-   "code": 13,
-   "size": 13760176,
-   "sha256": "c1a1f64899e30d926ef2b6bbb7a505124a9f7232a8d1cf75db822d2dada23f37",
+   "code": 14,
+   "size": 22156942,
+   "sha256": "64b06a7a2f0e65a8cd92727e45c12f69c0aca5b8cc7738db494e01cd138e0b7c",
    "enc": 1
   }
  ],
