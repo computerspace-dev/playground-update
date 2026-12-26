@@ -1,13 +1,13 @@
 {
- "ver": "6.2",
- "note": "모아모아 타일",
+ "ver": "6.3",
+ "note": "보물섬 탐험대 자동 점프, 보호자 앱에서 메뉴로 보내기",
  "files": [
   {
-   "file": "main-6.2.dat",
+   "file": "main-6.3.dat",
    "pkg": "kr.family.playground",
-   "code": 17,
-   "size": 24934506,
-   "sha256": "f47ee50c2ad2c62207e1fb844da6ca755ce3dbaf5d3dff90c37e942c3c6922a1",
+   "code": 18,
+   "size": 24934573,
+   "sha256": "59f48530e5051f1ec1db67762ffd6ff7c57555578cc22d9802613cb63cf28a10",
    "enc": 1
   },
   {
@@ -61,11 +61,11 @@
    "enc": 1
   },
   {
-   "file": "books7-6.2.dat",
+   "file": "books7-6.3.dat",
    "pkg": "kr.family.playground.books7",
-   "code": 12,
-   "size": 13730877,
-   "sha256": "01fc7a432a56cc9a1c9d85f7aed36b4f21311a131e0050e04ff29563cc2c1b80",
+   "code": 13,
+   "size": 13760176,
+   "sha256": "c1a1f64899e30d926ef2b6bbb7a505124a9f7232a8d1cf75db822d2dada23f37",
    "enc": 1
   }
  ],
