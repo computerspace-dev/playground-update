@@ -1,13 +1,13 @@
 {
- "ver": "6.4",
- "note": "매일 학습지, 초등 4학년 과정까지, 완독 표시",
+ "ver": "6.5",
+ "note": "내 영상은 놀이 시간을 쓰지 않아요",
  "files": [
   {
-   "file": "main-6.4.dat",
+   "file": "main-6.5.dat",
    "pkg": "kr.family.playground",
-   "code": 19,
+   "code": 20,
    "size": 24938669,
-   "sha256": "a0b33af0ace9e418668e9f880790e57e294db3ad22e0376aa985051323f0373b",
+   "sha256": "c598e6cf9cd3180124c7a8105060f0c99bb4db7b1bfa3b78830bef12f2b6c31f",
    "enc": 1
   },
   {
