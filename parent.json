@@ -1,8 +1,8 @@
 {
- "ver": "1.7",
- "code": 8,
- "note": "지도에서 핀으로 지역 고르기, 학습지 기록 보기",
- "file": "parent-1.7.dat",
+ "ver": "1.8",
+ "code": 9,
+ "note": "내 영상을 놀이 시간에서 빼기",
+ "file": "parent-1.8.dat",
  "size": 1331921,
- "sha256": "c6d36e35af945edfc3e4e3294040132e2e07d45e2abc0d63e190a2df64bba5be"
+ "sha256": "8603bc22305561fbabef181893a6f79bf099e3770e98363cd6587f69cf491927"
 }
