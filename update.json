@@ -1,13 +1,13 @@
 {
- "ver": "6.9",
- "note": "읽는 말에 색, 보기 그림, 별 규칙",
+ "ver": "7.0",
+ "note": "코딩 놀이가 3D 코딩 구조대로, 따라 추기",
  "files": [
   {
-   "file": "main-6.9.dat",
+   "file": "main-7.0.dat",
    "pkg": "kr.family.playground",
-   "code": 24,
+   "code": 25,
    "size": 24980326,
-   "sha256": "a37fde61bea3d68954f4e3277747326fbfb66c6df0b1a65b0c18a155b6f7baf9",
+   "sha256": "524f722649820e35141a887b633f91cb9f65d0f5eb1594cb6fea2e7c29f7ae64",
    "enc": 1
   },
   {
@@ -66,6 +66,14 @@
    "code": 15,
    "size": 23389558,
    "sha256": "24c7c60977fb5d147a882339d5115ef3d6d5cfeb9368f220e84af6488ecf537a",
+   "enc": 1
+  },
+  {
+   "file": "books8-7.0.dat",
+   "pkg": "kr.family.playground.books8",
+   "code": 16,
+   "size": 338422,
+   "sha256": "6818c19cb3bacd1887dc7edd7de57530b9c19f3d98818edbbaf70289c502b2a2",
    "enc": 1
   }
  ],
