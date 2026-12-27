@@ -1,13 +1,13 @@
 {
- "ver": "7.1",
- "note": "미로, 100칸, 공룡 발굴, 풍선 놀이가 3D로",
+ "ver": "7.2",
+ "note": "한글 합체와 와이파이 그림",
  "files": [
   {
-   "file": "main-7.1.dat",
+   "file": "main-7.2.dat",
    "pkg": "kr.family.playground",
-   "code": 26,
+   "code": 27,
    "size": 24980326,
-   "sha256": "2e5a06d07362718983952cab440f77cf7361e41149885d0fb74171dfcc9bd08a",
+   "sha256": "062a166d0222fbfc3ae89eb3c8ff43a3244d0c02690731ab76712cc1b3e6e93d",
    "enc": 1
   },
   {
@@ -69,11 +69,11 @@
    "enc": 1
   },
   {
-   "file": "books8-7.1.dat",
+   "file": "books8-7.2.dat",
    "pkg": "kr.family.playground.books8",
-   "code": 17,
-   "size": 570716,
-   "sha256": "bb4630a5f5bf25b7fb59a8d3ac1db48bfb61d7a2acd76122a4159e7e3daa9ba0",
+   "code": 18,
+   "size": 2818872,
+   "sha256": "c9de1f901983a5ab6e7b6a96843868949985aa6473cbceb6ea93cd5ba008ff91",
    "enc": 1
   }
  ],
