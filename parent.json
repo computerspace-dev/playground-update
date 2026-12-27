@@ -1,8 +1,8 @@
 {
- "ver": "2.2",
- "code": 13,
- "note": "읽는 말에 색, 보기 그림, 별 규칙",
- "file": "parent-2.2.dat",
+ "ver": "2.3",
+ "code": 14,
+ "note": "한글 합체로 보내기와 헷갈리는 글자 보기",
+ "file": "parent-2.3.dat",
  "size": 1340113,
- "sha256": "d3c4c33b5103bbe9e0a263eb064ea3b409de0fb403480be02d9779ddd2e32945"
+ "sha256": "e0f07da032badc4a79e2d12b43ba03218486416baf5787c1c4753424f4e1a10e"
 }
