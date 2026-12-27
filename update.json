@@ -1,13 +1,13 @@
 {
- "ver": "6.7",
- "note": "공부마다 별 더 주기, 자주 쓰는 말 넣고 지우기",
+ "ver": "6.8",
+ "note": "보호자 앱과 끊기지 않게 잇기",
  "files": [
   {
-   "file": "main-6.7.dat",
+   "file": "main-6.8.dat",
    "pkg": "kr.family.playground",
-   "code": 22,
-   "size": 24968038,
-   "sha256": "c96915fd80e860552c6dacf3d6629160e3a39d111922961e818da581c31b72f5",
+   "code": 23,
+   "size": 24972134,
+   "sha256": "88b2f85b441409bc9f91862761f73f6791b3633e92e716b5b4a9fa90206ae91e",
    "enc": 1
   },
   {
