@@ -1,8 +1,8 @@
 {
- "ver": "2.0",
- "code": 11,
- "note": "공부마다 별 더 주기, 자주 쓰는 말 넣고 지우기",
- "file": "parent-2.0.dat",
- "size": 1336017,
- "sha256": "dffff023dbbe75cfa1db6b970555d80422854f7368ed1d2d67da0bb4860a4c81"
+ "ver": "2.1",
+ "code": 12,
+ "note": "보호자 앱과 끊기지 않게 잇기",
+ "file": "parent-2.1.dat",
+ "size": 1340113,
+ "sha256": "c09e49cca0c26c1b598cf00045bd63adde2ffc1fef618a3940b9383da8810611"
 }
