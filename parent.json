@@ -1,8 +1,8 @@
 {
- "ver": "2.1",
- "code": 12,
- "note": "보호자 앱과 끊기지 않게 잇기",
- "file": "parent-2.1.dat",
+ "ver": "2.2",
+ "code": 13,
+ "note": "읽는 말에 색, 보기 그림, 별 규칙",
+ "file": "parent-2.2.dat",
  "size": 1340113,
- "sha256": "c09e49cca0c26c1b598cf00045bd63adde2ffc1fef618a3940b9383da8810611"
+ "sha256": "d3c4c33b5103bbe9e0a263eb064ea3b409de0fb403480be02d9779ddd2e32945"
 }
