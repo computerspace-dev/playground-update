@@ -1,13 +1,13 @@
 {
- "ver": "7.0",
- "note": "코딩 놀이가 3D 코딩 구조대로, 따라 추기",
+ "ver": "7.1",
+ "note": "미로, 100칸, 공룡 발굴, 풍선 놀이가 3D로",
  "files": [
   {
-   "file": "main-7.0.dat",
+   "file": "main-7.1.dat",
    "pkg": "kr.family.playground",
-   "code": 25,
+   "code": 26,
    "size": 24980326,
-   "sha256": "524f722649820e35141a887b633f91cb9f65d0f5eb1594cb6fea2e7c29f7ae64",
+   "sha256": "2e5a06d07362718983952cab440f77cf7361e41149885d0fb74171dfcc9bd08a",
    "enc": 1
   },
   {
@@ -69,11 +69,11 @@
    "enc": 1
   },
   {
-   "file": "books8-7.0.dat",
+   "file": "books8-7.1.dat",
    "pkg": "kr.family.playground.books8",
-   "code": 16,
-   "size": 338422,
-   "sha256": "6818c19cb3bacd1887dc7edd7de57530b9c19f3d98818edbbaf70289c502b2a2",
+   "code": 17,
+   "size": 570716,
+   "sha256": "bb4630a5f5bf25b7fb59a8d3ac1db48bfb61d7a2acd76122a4159e7e3daa9ba0",
    "enc": 1
   }
  ],
