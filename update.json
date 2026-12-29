@@ -1,13 +1,13 @@
 {
- "ver": "7.5",
- "note": "차에서 하는 말놀이 열 가지",
+ "ver": "7.6",
+ "note": "보호자 앱이 집 밖에서도 이어지기",
  "files": [
   {
-   "file": "main-7.5.dat",
+   "file": "main-7.6.dat",
    "pkg": "kr.family.playground",
-   "code": 30,
-   "size": 24984422,
-   "sha256": "de2560a9df09fd478a55317ced37a33324ef63addfc004192b4834590aa89553",
+   "code": 31,
+   "size": 24992614,
+   "sha256": "b848acabffce2ebd380a5269aa0862c01c2a45c2daa3f42e4146193dc70ffd27",
    "enc": 1
   },
   {
