@@ -1,8 +1,8 @@
 {
- "ver": "2.4",
- "code": 15,
- "note": "태블릿 기록 지키기와 되살리기, 우리 마을 보기",
- "file": "parent-2.4.dat",
- "size": 1348371,
- "sha256": "5702aecd54110e039ccc4bc4398e024f30157b4827f46c8a26c4e2db1b8885ef"
+ "ver": "2.5",
+ "code": 16,
+ "note": "주간 편지, 말놀이와 옷장으로 보내기",
+ "file": "parent-2.5.dat",
+ "size": 1352532,
+ "sha256": "38c5b23bb6067ddccb629ce2221411c650d6334eb97a75deeaf22cadd3b5c446"
 }
