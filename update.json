@@ -1,13 +1,13 @@
 {
- "ver": "7.2",
- "note": "한글 합체와 와이파이 그림",
+ "ver": "7.3",
+ "note": "우리 마을 일곱 섬과 반짝돌, 기록 지키기",
  "files": [
   {
-   "file": "main-7.2.dat",
+   "file": "main-7.3.dat",
    "pkg": "kr.family.playground",
-   "code": 27,
-   "size": 24980326,
-   "sha256": "062a166d0222fbfc3ae89eb3c8ff43a3244d0c02690731ab76712cc1b3e6e93d",
+   "code": 28,
+   "size": 24984422,
+   "sha256": "5af60571fd9b481bb53f3f2458797f842af0c4746174cf4e100462bc9031dcc4",
    "enc": 1
   },
   {
@@ -69,11 +69,11 @@
    "enc": 1
   },
   {
-   "file": "books8-7.2.dat",
+   "file": "books8-7.3.dat",
    "pkg": "kr.family.playground.books8",
-   "code": 18,
-   "size": 2818872,
-   "sha256": "c9de1f901983a5ab6e7b6a96843868949985aa6473cbceb6ea93cd5ba008ff91",
+   "code": 19,
+   "size": 3597988,
+   "sha256": "29a848135b58918204ef453455525668d89cba4944f7aaa1c631cf58ed073b0f",
    "enc": 1
   }
  ],
