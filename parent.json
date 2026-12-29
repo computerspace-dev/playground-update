@@ -1,8 +1,8 @@
 {
- "ver": "2.3",
- "code": 14,
- "note": "한글 합체로 보내기와 헷갈리는 글자 보기",
- "file": "parent-2.3.dat",
- "size": 1340113,
- "sha256": "e0f07da032badc4a79e2d12b43ba03218486416baf5787c1c4753424f4e1a10e"
+ "ver": "2.4",
+ "code": 15,
+ "note": "태블릿 기록 지키기와 되살리기, 우리 마을 보기",
+ "file": "parent-2.4.dat",
+ "size": 1348371,
+ "sha256": "5702aecd54110e039ccc4bc4398e024f30157b4827f46c8a26c4e2db1b8885ef"
 }
