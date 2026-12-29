@@ -1,13 +1,13 @@
 {
- "ver": "7.4",
- "note": "캐릭터 옷장, 소리 내어 읽기, 내가 만든 책",
+ "ver": "7.5",
+ "note": "차에서 하는 말놀이 열 가지",
  "files": [
   {
-   "file": "main-7.4.dat",
+   "file": "main-7.5.dat",
    "pkg": "kr.family.playground",
-   "code": 29,
+   "code": 30,
    "size": 24984422,
-   "sha256": "faf7bb7ad74faba4dacc7402905bf5ba1bc500952f9cf09f0268501207dbe9fa",
+   "sha256": "de2560a9df09fd478a55317ced37a33324ef63addfc004192b4834590aa89553",
    "enc": 1
   },
   {
@@ -69,11 +69,11 @@
    "enc": 1
   },
   {
-   "file": "books8-7.4.dat",
+   "file": "books8-7.5.dat",
    "pkg": "kr.family.playground.books8",
-   "code": 20,
-   "size": 3933487,
-   "sha256": "138e8b8ec4a77cdd6fa17d1428d7f2c09e1d1a310e81adfda2edd1020fa9fb25",
+   "code": 21,
+   "size": 5164797,
+   "sha256": "425d7a93dcfc3cb183a026ee2f540b5f87b9c4406edaeea175a4aabbadac6e02",
    "enc": 1
   }
  ],
