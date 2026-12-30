@@ -1,13 +1,13 @@
 {
- "ver": "7.6",
- "note": "보호자 앱이 집 밖에서도 이어지기",
+ "ver": "7.7",
+ "note": "반짝돌 선물 받기와 개수 보기",
  "files": [
   {
-   "file": "main-7.6.dat",
+   "file": "main-7.7.dat",
    "pkg": "kr.family.playground",
-   "code": 31,
+   "code": 32,
    "size": 24992614,
-   "sha256": "b848acabffce2ebd380a5269aa0862c01c2a45c2daa3f42e4146193dc70ffd27",
+   "sha256": "269133a68a9c7aa1b3151e95d2a5ddb045a80afd52ac20b174c934984b6ce5ed",
    "enc": 1
   },
   {
@@ -69,11 +69,11 @@
    "enc": 1
   },
   {
-   "file": "books8-7.5.dat",
+   "file": "books8-7.7.dat",
    "pkg": "kr.family.playground.books8",
-   "code": 21,
-   "size": 5164797,
-   "sha256": "425d7a93dcfc3cb183a026ee2f540b5f87b9c4406edaeea175a4aabbadac6e02",
+   "code": 22,
+   "size": 5181607,
+   "sha256": "f36588a46723395e7f3b17be829130e1942d78918f841b50ae2dc383d0e9f9b3",
    "enc": 1
   }
  ],
