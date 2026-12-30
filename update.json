@@ -1,13 +1,13 @@
 {
- "ver": "7.7",
- "note": "반짝돌 선물 받기와 개수 보기",
+ "ver": "7.8",
+ "note": "반짝돌 더 받기와 화면 끄면 조용히",
  "files": [
   {
-   "file": "main-7.7.dat",
+   "file": "main-7.8.dat",
    "pkg": "kr.family.playground",
-   "code": 32,
+   "code": 33,
    "size": 24992614,
-   "sha256": "269133a68a9c7aa1b3151e95d2a5ddb045a80afd52ac20b174c934984b6ce5ed",
+   "sha256": "22ba7390aff61f0336b9b38573dd0ca3f67e0f856717eeb5dc7e3b529eee330e",
    "enc": 1
   },
   {
@@ -69,11 +69,11 @@
    "enc": 1
   },
   {
-   "file": "books8-7.7.dat",
+   "file": "books8-7.8.dat",
    "pkg": "kr.family.playground.books8",
-   "code": 22,
-   "size": 5181607,
-   "sha256": "f36588a46723395e7f3b17be829130e1942d78918f841b50ae2dc383d0e9f9b3",
+   "code": 23,
+   "size": 5194176,
+   "sha256": "9e5cffd035468e2632b431b754566b24e648f3f2e734df65e43001f4a3e5cdc0",
    "enc": 1
   }
  ],
