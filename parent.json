@@ -1,8 +1,8 @@
 {
- "ver": "2.7",
- "code": 18,
- "note": "반짝돌 선물하기와 개수 보기",
- "file": "parent-2.7.dat",
- "size": 1369048,
- "sha256": "881d2802fdb6e2ed4de973f2e55c8bdc43659113dced809ac11dbc3148162231"
+ "ver": "2.8",
+ "code": 19,
+ "note": "반짝돌 통장(모으고 쓴 기록)",
+ "file": "parent-2.8.dat",
+ "size": 1373211,
+ "sha256": "f773b0730863269de0ada9216892242bdf5d1fcf067a0ecdecedb6e482aa561c"
 }
