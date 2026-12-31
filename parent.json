@@ -1,8 +1,8 @@
 {
- "ver": "2.9",
- "code": 20,
- "note": "아이 앱이 켜지면 알림 받기",
- "file": "parent-2.9.dat",
+ "ver": "3.0",
+ "code": 21,
+ "note": "또박또박 말하기로 바로 보내기",
+ "file": "parent-3.0.dat",
  "size": 1381540,
- "sha256": "3cbdfa3f9d2b8e7381c3387a3d3f65df5bf54d5b6c8aaa87ec84a71fafc4d4ea"
+ "sha256": "3931867a0d6f5bb7cb728f595ce965d729a67e3596f87954ec7fb82ad288ae93"
 }
