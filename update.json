@@ -1,13 +1,13 @@
 {
- "ver": "7.8",
- "note": "반짝돌 더 받기와 화면 끄면 조용히",
+ "ver": "7.9",
+ "note": "켜면 보호자 휴대폰에 알림",
  "files": [
   {
-   "file": "main-7.8.dat",
+   "file": "main-7.9.dat",
    "pkg": "kr.family.playground",
-   "code": 33,
+   "code": 34,
    "size": 24992614,
-   "sha256": "22ba7390aff61f0336b9b38573dd0ca3f67e0f856717eeb5dc7e3b529eee330e",
+   "sha256": "e054d80e81b13c11f16d8a1aa9e4d6a4b867674d67a5a6f343f32a1aaba0353d",
    "enc": 1
   },
   {
