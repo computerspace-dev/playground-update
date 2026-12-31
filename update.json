@@ -69,11 +69,11 @@
    "enc": 1
   },
   {
-   "file": "books8-8.0.dat",
+   "file": "books8-8.1.dat",
    "pkg": "kr.family.playground.books8",
-   "code": 24,
-   "size": 5256744,
-   "sha256": "353dcd657823d77cd8aad274258cb3162deacd6918482a141ccb3fffccbde08f",
+   "code": 25,
+   "size": 5557975,
+   "sha256": "5bc914e6e3abb9ec4a24404938932098d1a75faf1a2551f5ce3baccea5697d5b",
    "enc": 1
   },
   {
