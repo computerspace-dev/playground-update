@@ -1,13 +1,13 @@
 {
- "ver": "7.9",
- "note": "켜면 보호자 휴대폰에 알림",
+ "ver": "8.0",
+ "note": "또박또박 말하기와 듣는 귀",
  "files": [
   {
-   "file": "main-7.9.dat",
+   "file": "main-8.0.dat",
    "pkg": "kr.family.playground",
-   "code": 34,
+   "code": 35,
    "size": 24992614,
-   "sha256": "e054d80e81b13c11f16d8a1aa9e4d6a4b867674d67a5a6f343f32a1aaba0353d",
+   "sha256": "69a64009e7f010d502c5c3a0f6dbe829e292d402090037bb5122cf3f99b74455",
    "enc": 1
   },
   {
@@ -69,11 +69,27 @@
    "enc": 1
   },
   {
-   "file": "books8-7.8.dat",
+   "file": "books8-8.0.dat",
    "pkg": "kr.family.playground.books8",
-   "code": 23,
-   "size": 5194176,
-   "sha256": "9e5cffd035468e2632b431b754566b24e648f3f2e734df65e43001f4a3e5cdc0",
+   "code": 24,
+   "size": 5256744,
+   "sha256": "353dcd657823d77cd8aad274258cb3162deacd6918482a141ccb3fffccbde08f",
+   "enc": 1
+  },
+  {
+   "file": "books9-8.0.dat",
+   "pkg": "kr.family.playground.books9",
+   "code": 24,
+   "size": 79427147,
+   "sha256": "71178b28ed1c1f70b36b97bd04f80b151ba59b419c525b5c887f56c71d76e01a",
+   "enc": 1
+  },
+  {
+   "file": "books10-8.0.dat",
+   "pkg": "kr.family.playground.books10",
+   "code": 24,
+   "size": 70050409,
+   "sha256": "b52dd5285df3dc8ea4bc4c03abab58bb31135496f0ed517c7bff8add53bdbb86",
    "enc": 1
   }
  ],
