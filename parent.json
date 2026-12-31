@@ -1,8 +1,8 @@
 {
- "ver": "3.0",
- "code": 21,
- "note": "또박또박 말하기로 바로 보내기",
- "file": "parent-3.0.dat",
+ "ver": "3.1",
+ "code": 22,
+ "note": "듣는 기준 고르기와 또박또박 말하기 기록",
+ "file": "parent-3.1.dat",
  "size": 1381540,
- "sha256": "3931867a0d6f5bb7cb728f595ce965d729a67e3596f87954ec7fb82ad288ae93"
+ "sha256": "8f1b3d1637b8ab03e107bba33f27cc583f37bb186e6b9872e4515d5a8b234eff"
 }
